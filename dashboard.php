@@ -18,10 +18,11 @@ if (!isset($_SESSION['user_name'])) {
 </head>
 <body><div class="container">
     <h1>Welcome, <?php echo $_SESSION['user_name']; ?>!</h1>
-    <p>Sulati na dayon!.</p>
+    <p>Start your day writing your unsolved thoughts!.</p>
 
-    <div class= 
-    <a href="logout.php">Logout</a>
+    <div class="dashboard-links">
+        <a href="logout.php">Logout</a>
+    </div>
 </div>
 
 </body>

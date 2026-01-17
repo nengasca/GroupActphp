@@ -30,7 +30,7 @@ if (isset($_POST['login'])) {
         <input type="email" name="email" placeholder="Email" required>
         <input type="password" name="password" placeholder="Password" required>
         <button type="submit" name="login">Login</button>
-        <p>New Yaarn? <a href="signup.php">Create an account</a></p>
+        <p>User? <a href="signup.php">Create an account</a></p>
     </form>
 </body>
 </html>
